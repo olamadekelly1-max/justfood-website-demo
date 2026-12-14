@@ -18,3 +18,21 @@
 @keyframes riceIntroExit{to{opacity:0;visibility:hidden}}
 @media(max-width:600px){.intro-rice-wrap{width:84vw;height:84vw}.intro-copy{top:15%}.intro-caption{bottom:14%;font-size:8px;letter-spacing:2px}}
 @media(prefers-reduced-motion:reduce){.intro{animation-duration:.01ms;animation-delay:0s}.intro-rice-wrap,.intro-copy,.intro-caption,.steam,.intro-rice{animation:none}}
+
+
+/* Brand badge inspired by the red oval JustFood apron logo */
+.logo,.intro-logo{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:148px;min-height:58px;padding:8px 18px;
+  border:3px solid #fff;border-radius:50%;
+  background:#c91f2b;color:#fff!important;
+  font:800 25px/1 'Playfair Display',serif;
+  letter-spacing:-1.5px;text-shadow:0 1px 1px #7b1018;
+  box-shadow:0 4px 14px #0002;
+}
+.logo span,.intro-logo span{color:#fff!important;font-weight:800}
+.logo b,.intro-logo b{color:#f6c64c!important}
+.intro-logo{min-width:190px;min-height:76px;font-size:34px;border-width:4px}
+header .logo{min-width:125px;min-height:49px;font-size:22px;padding:7px 14px}
+footer .logo{min-width:125px;min-height:49px;font-size:22px;padding:7px 14px}
+@media(max-width:600px){.intro-logo{min-width:170px;min-height:68px;font-size:30px}}
