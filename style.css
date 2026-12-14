@@ -36,3 +36,19 @@
 header .logo{min-width:125px;min-height:49px;font-size:22px;padding:7px 14px}
 footer .logo{min-width:125px;min-height:49px;font-size:22px;padding:7px 14px}
 @media(max-width:600px){.intro-logo{min-width:170px;min-height:68px;font-size:30px}}
+
+/* Make the JustFood badge read like the real apron/storefront mark */
+.logo,.intro-logo{position:relative;overflow:visible;padding-bottom:15px}
+.logo:before,.intro-logo:before{
+ content:"♨";position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+ color:#fff;font:700 18px/1 sans-serif;text-shadow:0 1px 2px #7b1018;
+}
+.logo:after,.intro-logo:after{
+ content:"FOOD FOR ALL";position:absolute;bottom:5px;left:0;right:0;
+ color:#fff;font:700 6px/1 'DM Sans',sans-serif;letter-spacing:2px;
+ text-align:center;text-shadow:none;
+}
+.intro-logo:before{top:-17px;font-size:22px}
+.intro-logo:after{bottom:7px;font-size:7px}
+header .logo:before,footer .logo:before{top:-10px;font-size:15px}
+header .logo:after,footer .logo:after{bottom:4px;font-size:5px;letter-spacing:1.5px}
